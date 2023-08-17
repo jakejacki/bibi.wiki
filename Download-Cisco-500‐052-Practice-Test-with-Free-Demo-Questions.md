@@ -29,7 +29,7 @@ In conclusion, achieving a Cisco certification can significantly enhance a profe
 
 
 
-GET MORE INFO: [**https://www.pass4surehub.com/cisco/500-052-dumps.html**](**https://www.pass4surehub.com/cisco/500-052-dumps.html**)
+GET MORE INFO: [**https://www.pass4surehub.com/cisco/500-052-dumps.html**](https://www.pass4surehub.com/cisco/500-052-dumps.html)
 
 
 
